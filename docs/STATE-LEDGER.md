@@ -3,6 +3,21 @@
 Writable from coordinator chat / human. Write must be SHA (>=7 hex) or FAIL. "(this commit)" is illegal.
 Path: docs/STATE-LEDGER.md
 
+GATE: JOB=EMAILX STATUS=QUIET NEXT=SKIP SKIP=5LEVER,PACK,THEME,POST
+DATE | JOB | title | verdict
+2026-12-13 | EMAILX | Quiet window — zero new OS-context threads | QUIET
+Excerpt: NONE
+Seed: Weekly Spine names UptakeEmailX=Y and WeekRollup=QUIET; FiveLever=SKIP; do not stamp Returned; hold skill-finder Exploring
+Write: SHA 6668b242
+Uptake: used prior State? Y + 2026-10-25 EMAILX QUIET, 2026-10-25 WEEKLY QUIET
+## 2026-12-13 | Weekly Email Crossing
+Title: Quiet window — zero new OS-context threads
+Verdict: QUIET
+Stamp: no new Exploring; Dilute-hold on noise; no Returned; skill-finder stays Exploring
+Pattern: helpful-context Already-present/Exploring; AI repos and noise Dilute-hold
+Seed: Weekly Spine names UptakeEmailX=Y and WeekRollup=QUIET; FiveLever=SKIP
+Write: SHA 6668b242
+
 GATE: JOB=WEEKLY STATUS=QUIET NEXT=SKIP SKIP=DRAFT,5LEVER,PACK,THEME,POST
 DATE | JOB | title | verdict
 2026-10-25 | WEEKLY | Silence holds — AI repos Dilute, skill-finder Exploring, no new seed | QUIET
