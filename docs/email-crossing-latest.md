@@ -2,37 +2,39 @@
 
 **Status:** Exploring only. Not current truth. Ledger is current.
 **Job:** Night Honey Peek (daily) → Dawn newspaper → Weekly Email Crossing (Sun 08:00) → Weekly Spine 09:00
-**Updated:** 2026-10-25 Weekly Email Crossing
+**Updated:** 2026-12-13 Weekly Email Crossing
 **Track:** QUIET
-**Stamp:** Dilute-hold on AI GitHub repos list. No Returned. No sixth species.
+**Stamp:** No new signals. No Returned. No sixth species. Five species hold.
 
 ## Window
 Capture inbox: tlrigbank@gmail.com
 Usual sender: tysonlrigby@gmail.com
-Window searched: newer_than:8d (through 2026-10-25)
+Window searched: newer_than:8d (through 2026-12-13)
 Searches: from:tysonlrigby@gmail.com newer_than:8d (max 30); subject:(review OR helpful OR context OR skill OR github OR check OR useful) newer_than:8d (max 20)
-Result: 1 new thread. 1 skipped already harvested.
+Result: 0 new OS-context threads. 2 noise threads skipped (GitHub password resets).
 
 ## Daily peek pattern (feeds Weekly Spine; does not stamp Returned)
 | recurring topic | days seen | score | vessel or hold |
 |---|---|---|---|
-| helpful-context / skill links | Sep 22–29; Oct 13,14,17,18 | Already-present / Exploring | skill-finder / knowledge-honeycomb hold |
+| helpful-context / skill links | Sep–Oct (prior) | Already-present / Exploring | skill-finder / knowledge-honeycomb hold |
 | AI GitHub repos listicle | Oct 25 | Dilute | Dilute-hold; no new factory |
-| LinkedIn AI-agency / founder-agents | Oct 2 Night | Dilute | Dilute-hold; no new factory |
-| job-alerts | Oct 2 Night | Dilute | Thursday Opportunity hold |
+| LinkedIn AI-agency / founder-agents | Oct 2 | Dilute | Dilute-hold; no new factory |
+| job-alerts / noise | prior + Dec 12 | Dilute | Thursday Opportunity / noise hold |
 
-## Weekly harvest 2026-10-25
+## Weekly harvest 2026-12-13
 | message_id | subject | score | stamp |
 |---|---|---|---|
-| 1a1737d42e976d7b | Review for helpful context | Dilute | Dilute-hold |
+| (none) | — | — | QUIET |
 
 ## Chosen strategy
-QUIET. One new LinkedIn listicle of top AI GitHub repos (OpenClaw, n8n, Ollama, Langflow, Dify, LangChain, Open WebUI, DeepSeek-V3, Gemini CLI, RAGFlow, Claude Code, CrewAI). Scores Dilute — firehose of popular tools, does not map into existing vessel without new space. Prior skill-finder remains Exploring. No patch. Hook 5 remains RETIRE. Five species hold. No Returned.
+QUIET. Zero new OS-context threads in 8d window from tysonlrigby@gmail.com. Subject search hit only GitHub password-reset noise (Dilute). Prior patterns remain Already-present/Exploring or Dilute-hold. No Complementary item. No patch. Hook 5 remains RETIRE. Five species hold. Spine immune. Honey relationship-only. No Returned.
 
 ## Seed for Weekly Spine
-UptakeEmailX=Y. UptakeEmailPeek=Y. WeekRollup=QUIET. DailyEmailPattern=helpful-context and skill links Already-present/Exploring; AI GitHub repos list Dilute-hold. EcosystemDive=Dilute-hold stays; skill-finder Exploring only. FiveLever=SKIP. Fork: NONE.
+UptakeEmailX=Y. UptakeEmailPeek=Y. WeekRollup=QUIET. DailyEmailPattern=helpful-context and skill links Already-present/Exploring; AI repos and noise Dilute-hold. EcosystemDive=Dilute-hold stays; skill-finder Exploring only; no new seed. FiveLever=SKIP. Fork: NONE.
 
 ## Harvested message_ids (do not reprocess)
+### 2026-12-13 Weekly
+(none new OS-context)
 ### 2026-10-25 Weekly
 - 1a1737d42e976d7b
 ### 2026-10-18 Weekly
@@ -40,21 +42,5 @@ UptakeEmailX=Y. UptakeEmailPeek=Y. WeekRollup=QUIET. DailyEmailPattern=helpful-c
 - 1a13d7b3182a4382
 - 1a13aaf725fba6ec
 - 1a135eef855b875d
-### 2026-10-11 Weekly
-(none — gmail_search returned no threads)
-### 2026-10-06 Night Peek
-(none — gmail_search from:tysonlrigby@gmail.com newer_than:2d returned no threads)
-### 2026-10-05 Night Peek
-(none — gmail_search from:tysonlrigby@gmail.com newer_than:2d returned no threads)
-### 2026-10-04 Night Peek
-(none — gmail_search from:tysonlrigby@gmail.com newer_than:2d returned no threads)
-### 2026-10-04 Weekly
-(none — 8d window already listed below)
-### 2026-10-03 Night Peek
-(none — 4 threads in 2d window already listed under 2026-10-02)
-### 2026-10-02 Night Peek
-- 1a0ff00e696d0bda
-- 1a0fedbce2db2ae9
-- 1a0fedb1294b79de
-- 1a0fed9990cd3fc8
-### prior ids retained from 2026-10-11 file
+### prior retained
+(see previous file for older Night/Weekly ids)
